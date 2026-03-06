@@ -1,0 +1,7 @@
+llama-index
+llama-index-embeddings-huggingface
+fastmcp
+pandas
+fastapi
+uvicorn
+pydantic
